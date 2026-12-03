@@ -62,7 +62,7 @@ in bold.
 | Pairing | Setup | The EEOC's daily run | AI operations' daily run | Cost | Who the jobs run as |
 | --- | --- | --- | --- | --- | --- |
 | **AWS with Databricks (Free Edition)** | **Terraform from CloudShell with a workspace token; account groups made by hand** | **Loads in 55 s and 17 s, then all 127 seeds, models and tests in 70 s** | **Load in 58 s, then all 128 in 68 s** | **Nothing** | **One person's token, the owner of what it makes; a column mask hides names from everyone** |
-| [AWS with Snowflake](https://github.com/iamkevinstreet/data-platform-aws-snowflake) (trial) | Terraform from CloudShell with a key that never leaves it | Loads in 32 s and 22 s, then all 127 seeds, models and tests in 30 s | Load in 34 s, then all 128 in 32 s | Trial credits: 0.082 for the EEOC's daily run and 0.079 for AI operations' on Nov 11, under a 20-credit monthly quota | A service user per job, by GitHub's OIDC token; a masking policy hides names from every role |
+| [AWS with Snowflake](https://github.com/iamkevinstreet/data-platform-aws-snowflake) (Enterprise, on demand) | Terraform from CloudShell with a key that never leaves it | Loads in 32 s and 22 s, then all 127 seeds, models and tests in 30 s | Load in 34 s, then all 128 in 32 s | About $13.50 a month for both: 0.082 credits for the EEOC's daily run and 0.079 for AI operations' on Nov 11, at $3.00 a credit, under a 7-credit monthly quota | A service user per job, by GitHub's OIDC token; a masking policy hides names from every role |
 
 Measured in the same daily runs on Nov 10, on the same commits: eeoc-charge-intake's
 [42887179186](https://github.com/iamkevinstreet/eeoc-charge-intake/actions/runs/42887179186) and

@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- **Snowflake's row in the pairings table** says a paid account, where it said a trial: about
+  $13.50 a month for both projects' daily runs, under a quota of 7 credits where it was 20, as
+  data-platform-aws-snowflake's own table now reads.
 - **The pairings table,** as data-platform-aws-snowflake carries it: both projects' daily runs
   measured on Databricks and on Snowflake in the same runs of Nov 10, with what each cost and who
   its jobs run as.
