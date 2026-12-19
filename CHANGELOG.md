@@ -10,6 +10,9 @@ names belongs to that history and is not in this repository.
 
 ## Unreleased
 
+- **A way to write from here.** Under the link to the case study, the README gives the email address,
+  with a subject that says the email came from this repository, so a reader who found the project on
+  GitHub can write without going to the site first.
 - **The toolkit, v0.6.2 to v0.8.5.** Every `kds-*` package moves to utils v0.8.5, and the three
   checks the workflows take from it (hours, licences, sign-offs) move with them, so the project
   pins one commit of the toolkit. Nothing in this project's code changes for it, and no other
