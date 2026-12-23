@@ -1,6 +1,6 @@
 # Author:            Kevin Street
 # Created on:        2026-11-09
-# Last modified on:  2026-11-09
+# Last modified on:  2026-12-23
 #
 # What changes between accounts: the region, the bucket's name, and the
 # repositories and branch whose workflows may assume the CI role, by
@@ -24,8 +24,8 @@ variable "deployers" {
     id         = number
   }))
   default = [
-    { repository = "iamkevinstreet/ai-operations", id = 1450000844 },
-    { repository = "iamkevinstreet/eeoc-charge-intake", id = 1418185196 },
+    { repository = "iamkevinstreet/ai-operations", id = 1486330636 },
+    { repository = "iamkevinstreet/eeoc-charge-intake", id = 1486329994 },
   ]
 
   validation {
