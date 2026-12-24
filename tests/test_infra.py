@@ -6,7 +6,7 @@
 """
 Author:            Kevin Street
 Created on:        2026-11-09
-Last modified on:  2026-11-10
+Last modified on:  2026-12-24
 
 Tests the Terraform without a cloud account: every file parses, every
 provider is pinned to a range, the bucket can never be public, the CI
@@ -133,8 +133,10 @@ def _resource(
     kind = required(kind=kind)
     # log.debug("Takes the name, which the caller must give")
     name = required(name=name)
+    # log.debug("Takes the resources, each a type, then a name, then its arguments")
+    resources: list[dict[str, dict[str, dict[str, Any]]]] = blocks["resource"]
     # log.debug("Finds it among the resources")
-    return next(r[kind][name] for r in blocks["resource"] if kind in r and name in r[kind])
+    return next(r[kind][name] for r in resources if kind in r and name in r[kind])
 
 
 # log.debug("Defines the test that every provider is pinned")
